@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  font-family: "Alice", serif;
+}
+
+body {
+  background-image: url(assets/bg-image.jpg);
+  background-size: cover;
+}
+
+#page {
+  box-sizing: border-box;
+  width: 800px;
+  padding: 24px;
+  background-color: #f0e8c2;
+  margin: 48px auto;
+}
+main {
+  padding: 24px;
+}
+#about p + p {
+  margin-bottom: 12px;
+}
+ul {
+  padding-left: 24px;
+}
+h1 {
+  font-size: 40px;
+  color: #291b1a;
+  margin-bottom: 4px;
+}
+
+h2 {
+  font-size: 24px;
+  color: #291b1a;
+  margin-bottom: 4px;
+}
+
+h1,
+h2 {
+  line-height: 150%;
+}
